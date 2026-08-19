@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+recordings/
+
+# Generated kernel-module build products
+driver/uvcvideo-alt11/*.o
+driver/uvcvideo-alt11/*.ko
+driver/uvcvideo-alt11/*.mod
+driver/uvcvideo-alt11/*.mod.c
+driver/uvcvideo-alt11/Module.symvers
+driver/uvcvideo-alt11/modules.order
+driver/uvcvideo-alt11/.*.cmd
+driver/uvcvideo-alt11/.module-common.o
